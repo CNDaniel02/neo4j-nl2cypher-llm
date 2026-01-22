@@ -1,7 +1,16 @@
 # Neo4j NL2Cypher LLM Query System
 
-This project is a full-stack application that enables users to query a Neo4j graph database using natural language.
-An LLM is used to translate human questions into Cypher queries, execute them on Neo4j, and convert the query results back into human-readable responses.
+This project is a full-stack system designed to enable fast and intuitive querying of internal data using natural language.
+Users can explore and retrieve insights from structured internal datasets without needing to understand database schemas,
+query languages, or graph structures.
+
+The system leverages LLMs and a graph database backend to translate natural language questions into executable queries,
+retrieve relevant data, and summarize the results in human-readable form.
+
+## 🎯 Project Motivation
+In many real-world scenarios, internal data is stored in complex databases that are difficult for non-technical users to query.
+This project aims to lower the barrier to internal data access by allowing users to interact with data using natural language.
+
 
 ## 🚀 Key Features
 - Natural language → Cypher query generation using LLMs
