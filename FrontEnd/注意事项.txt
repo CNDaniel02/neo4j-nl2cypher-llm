@@ -1,0 +1,5 @@
+1. 安装nodejs
+2. 在当前目录下 打开命令行 输入 npm install (等待安装完成)
+2.1 如果速度慢的话 输入 npm install --registry http://mirrors.cloud.tencent.com/npm/
+3. 打开命令行 输入 npm run serve (等待编译完成)
+4. 打开浏览器 输入 http://localhost:8080/ 即可访问
